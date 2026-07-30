@@ -1,0 +1,14 @@
+{
+  "name": "ship-github",
+  "description": "Commit-and-push skill: staged deliberately, conventional commit, PR on request.",
+  "owner": { "name": "Josh Lawrence", "email": "josh.lawrence@socotra.com" },
+  "plugins": [
+    {
+      "name": "ship-github",
+      "source": ".",
+      "description": "Stage only the touched files, branch, conventional-commit with the verification, push, PR on request.",
+      "version": "0.1.0",
+      "keywords": ["git", "github", "commit", "pull-request", "workflow"]
+    }
+  ]
+}
