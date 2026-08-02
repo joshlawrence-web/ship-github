@@ -1,8 +1,8 @@
 {
   "name": "ship-github",
   "displayName": "Ship GitHub",
-  "version": "0.1.0",
-  "description": "Commit and push a verified change: stage only the touched files (never git add -A), branch off the default branch, write a conventional commit that records what was verified, push, and open a PR on request.",
+  "version": "0.2.0",
+  "description": "Get a verified change onto GitHub: version-bump a plugin repo, stage only the touched files, branch, conventional-commit with the proof, push, PR, and merge to main.",
   "author": { "name": "Josh Lawrence", "email": "josh.lawrence@socotra.com" },
   "repository": "https://github.com/joshlawrence-web/ship-github",
   "keywords": ["git", "github", "commit", "pull-request", "workflow"],

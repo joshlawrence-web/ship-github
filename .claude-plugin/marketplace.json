@@ -1,13 +1,13 @@
 {
   "name": "ship-github",
-  "description": "Commit-and-push skill: staged deliberately, conventional commit, PR on request.",
+  "description": "Ship a verified change to main: version bump, deliberate staging, conventional commit, push, PR, merge.",
   "owner": { "name": "Josh Lawrence", "email": "josh.lawrence@socotra.com" },
   "plugins": [
     {
       "name": "ship-github",
       "source": ".",
-      "description": "Stage only the touched files, branch, conventional-commit with the verification, push, PR on request.",
-      "version": "0.1.0",
+      "description": "Version-bump, stage only the touched files, branch, conventional-commit with the proof, push, PR, merge to main.",
+      "version": "0.2.0",
       "keywords": ["git", "github", "commit", "pull-request", "workflow"]
     }
   ]
