@@ -7,7 +7,7 @@
       "name": "ship-github",
       "source": ".",
       "description": "Version-bump, stage only the touched files, branch, conventional-commit with the proof, push, PR, merge to main.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "keywords": ["git", "github", "commit", "pull-request", "workflow"]
     }
   ]

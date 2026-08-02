@@ -99,8 +99,18 @@ gh auth status        # needs a token with repo scope
 gh pr create --fill --base main
 ```
 
-Read the token scopes first: a read-only `GITHUB_TOKEN` will fail, and a `GH_TOKEN` with `repo` may
-be set separately in the environment. End the PR body with:
+Read the token scopes first — and when they look too thin for a PR, **suspect the environment before
+the token**. An agent's shell inherits `GITHUB_TOKEN` as it stood when the session launched, so a
+token rotated since then is invisible to it while the good one sits in the shell profile:
+
+```bash
+gh auth status                                    # scopes as this shell sees them
+grep -h 'GITHUB_TOKEN=\|GH_TOKEN=' ~/.zshrc ~/.zshenv ~/.bashrc 2>/dev/null   # scopes on disk
+```
+
+Differ? Re-export from the profile for the run rather than reporting a scope failure that no longer
+exists. A genuinely unscoped token needs `gh auth refresh -h github.com -s repo`, which is
+interactive — the user runs it, not you. End the PR body with:
 
 ```
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
